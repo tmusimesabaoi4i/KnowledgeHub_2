@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": "3b101904-4a27-4c6a-8323-310be0a3cec8",
+  "appDisplayName": "KnowledgeHub_2",
+  "region": "prod",
+  "environmentId": "4fcc3b0a-c809-edd9-a9f0-2a2c010aacbc",
+  "description": "",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
